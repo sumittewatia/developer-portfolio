@@ -1,0 +1,12 @@
+Git Commands - Q2
+
+1. git init - Naya repository banane ke liye
+2. git clone <url> - Kisi repo ko copy karne ke liye
+3. git status - Files ki status dekhne ke liye
+4. git add . - Saari files ko stage karne ke liye
+5. git commit -m "message" - Changes ko save karne ke liye
+6. git push - Changes ko GitHub par bhejne ke liye
+7. git pull - GitHub se latest changes lane ke liye
+8. git log - Commit history dekhne ke liye
+9. git branch - Branches dekhne ke liye
+10. git checkout - Branch badalne ke liye
