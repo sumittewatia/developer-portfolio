@@ -1,0 +1,35 @@
+Q1 - System Profile and Linux Command Outputs
+Course Outcome: CO1
+
+System Information:
+OS: Ubuntu 22.04 LTS
+Kernel: 5.15.0
+User: sumit
+Hostname: sumit-pc
+Shell: bash
+
+Commands Used:
+1. uname -a - Shows system and kernel information
+2. whoami - Shows current user
+3. pwd - Shows present working directory
+4. ls -la - Lists files with details
+5. df -h - Shows disk space
+6. free -h - Shows memory usage
+7. uptime - Shows system uptime
+
+Sample Output:
+$ uname -a
+Linux sumit-pc 5.15.0 Ubuntu
+
+$ whoami
+sumit
+
+$ pwd
+/home/sumit
+
+$ df -h
+Filesystem Size Used Avail Use%
+/dev/sda1 100G 25G 75G 25%
+
+Conclusion:
+I learned basic Linux commands to check system profile, disk and memory usage.
